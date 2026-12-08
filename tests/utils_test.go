@@ -117,7 +117,7 @@ func initLocalstack() (string, func()) {
 		panic(err)
 	}
 
-	endpoint := fmt.Sprintf("http://%s:%d", host, mappedPort.Int())
+	endpoint := fmt.Sprintf("http://%s:%d", host, mappedPort.Num())
 	return endpoint, terminate
 }
 
